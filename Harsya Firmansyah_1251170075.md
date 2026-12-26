@@ -166,9 +166,205 @@ else:
 ```
 
 4. Shorthand If
+  Jika Anda hanya memiliki satu pernyataan untuk dieksekusi, Anda dapat meletakkannya pada baris yang sama dengan if pernyataan tersebut. Contoh:
+```
+a = 5
+b = 2
+if a > b: print("a is greater than b")
+```
+Sebagai Catatan: Anda masih memerlukan tanda titik dua (:) setelah kondisi tersebut. Jika Anda memiliki satu pernyataan untuk *if* dan satu untuk *else*, Anda dapat menempatkannya pada baris yang sama menggunakan ekspresi kondisional, contoh:
+```
+a = 2
+b = 330
+print("A") if a > b else print("B")
+```
+   Ini disebut ekspresi kondisional (kadang-kadang dikenal sebagai "operator ternary"). Anda juga dapat menggunakan garis tunggal if/ else untuk memilih nilai dan menetapkannya ke variabel, contoh:
+```
+a = 10
+b = 20
+bigger = a if a > b else b
+print("Bigger is", bigger)
+```
+Sintaksnya mengikuti pola ini: ```variable = value_if_true if condition else value_if_false```
+  Anda dapat menggabungkan ekspresi kondisional, tetapi usahakan tetap singkat agar mudah dibaca, contoh:
+```
+a = 330
+b = 330
+print("A") if a > b else print("=") if a == b else print("B")
+```
+  Operator ternary sangat berguna untuk penugasan sederhana dan pernyataan pengembalian.
+```
+x = 15
+y = 20
+max_value = x if x > y else y
+print("Maximum value:", max_value)
+```
+  Pernyataan if singkat dan operator ternary harus digunakan ketika:
+- Syarat dan tindakannya sederhana.
+- Hal ini meningkatkan keterbacaan kode.
+- Anda ingin membuat tugas singkat berdasarkan suatu kondisi.
+
+  Sebagai catatan penting, meskipun pernyataan if yang disingkat dapat membuat kode lebih ringkas, hindari penggunaan berlebihan untuk kondisi yang kompleks. Untuk keterbacaan, gunakan pernyataan if-else biasa saat berurusan dengan banyak baris kode atau logika yang kompleks.
+  
 5. Logical Operators
+Operator logika digunakan untuk menggabungkan pernyataan kondisional. Python memiliki tiga operator logika:
+- *and* Mengembalikan True jika kedua pernyataan tersebut benar
+- *or* Mengembalikan True jika salah satu pernyataan benar
+- *not* Membalikkan hasilnya, mengembalikan False jika hasilnya benar
+  
+  Kata kunci and adalah operator logika, dan digunakan untuk menggabungkan pernyataan kondisional. Kedua kondisi harus benar agar seluruh ekspresi menjadi benar. Contoh:
+```
+a = 200
+b = 33
+c = 500
+if a > b and c > a:
+  print("Both conditions are True")
+```
+  Kata kunci or adalah operator logika, dan digunakan untuk menggabungkan pernyataan kondisional. Setidaknya satu kondisi harus benar agar seluruh ekspresi menjadi benar. Contoh:
+```
+a = 200
+b = 33
+c = 500
+if a > b or a > c:
+  print("At least one of the conditions is True")
+```
+  Kata kunci not adalah operator logika, dan digunakan untuk membalikkan hasil dari pernyataan kondisional. Contoh:
+```
+a = 33
+b = 200
+if not a > b:
+  print("a is NOT greater than b")
+```
+  Anda dapat menggabungkan beberapa operator logika dalam satu ekspresi. Python mengevaluasi *not* terlebih dahulu, kemudian *and*, lalu *or*.
+```
+age = 25
+is_student = False
+has_discount_code = True
+
+if (age < 18 or age > 65) and not is_student or has_discount_code:
+  print("Discount applies!")
+```
+  Saat menggabungkan beberapa operator logika, gunakan tanda kurung untuk memperjelas maksud Anda dan mengontrol urutan evaluasi. Contoh:
+```
+temperature = 25
+is_raining = False
+is_weekend = True
+
+if (temperature > 20 and not is_raining) or is_weekend:
+  print("Great day for outdoor activities!")
+```
+
 6. Nested If
+  Anda dapat memiliki ifpernyataan di dalam pernyataan *if*. Ini disebut pernyataan *bersarang if*. Contoh:
+```
+x = 41
+
+if x > 10:
+  print("Above ten,")
+  if x > 20:
+    print("and also above 20!")
+  else:
+    print("but not above 20.")
+```
+  Dalam contoh ini, pernyataan if bagian dalam hanya akan dijalankan jika kondisi luar ( x > 10 ) benar. Setiap tingkat penestingan menciptakan tingkat pengambilan keputusan yang lebih dalam. Kode tersebut mengevaluasi kondisi dari yang terluar ke dalam. Contoh:
+```
+age = 25
+has_license = True
+
+if age >= 18:
+  if has_license:
+    print("You can drive")
+  else:
+    print("You need a license")
+else:
+  print("You are too young to drive")
+```
+  Anda dapat membuat struktur bertingkat sedalam yang dibutuhkan, tetapi perlu diingat bahwa terlalu banyak tingkatan dapat membuat kode lebih sulit dibaca. Contoh:
+```
+score = 85
+attendance = 90
+submitted = True
+
+if score >= 60:
+  if attendance >= 80:
+    if submitted:
+      print("Pass with good standing")
+    else:
+      print("Pass but missing assignment")
+  else:
+    print("Pass but low attendance")
+else:
+  print("Fail")
+```
+  Terkadang, pernyataan if bersarang dapat disederhanakan menggunakan operator logika seperti dan. Pilihannya tergantung pada logika Anda. Contoh:
+```
+temperature = 25
+is_sunny = True
+
+if temperature > 20:
+  if is_sunny:
+    print("Perfect beach weather!")
+```
+  Bisa juga ditulis dengan *and* :
+```
+temperature = 25
+is_sunny = True
+
+if temperature > 20 and is_sunny:
+  print("Perfect beach weather!")
+```
+
 7. Pass Statement
+  Pernyataan *if* tidak boleh kosong, tetapi jika karena suatu alasan Anda memiliki pernyataan *if* tanpa isi, masukkan isi *pass* pernyataan tersebut untuk menghindari kesalahan. Contoh:
+```
+a = 33
+b = 200
+
+if b > a:
+  pass
+```
+  Pernyataan *pass* adalah operasi null - tidak ada yang terjadi saat dieksekusi. Pernyataan ini berfungsi sebagai tempat penampung. Pernyataan "pass" berguna dalam beberapa situasi:
+- Saat Anda membuat struktur kode tetapi belum mengimplementasikan logikanya.
+- Ketika sebuah pernyataan diperlukan secara sintaksis tetapi tidak ada tindakan yang dibutuhkan.
+- Sebagai tempat penampung untuk kode di masa mendatang selama pengembangan.
+- Dalam fungsi atau kelas kosong yang rencananya akan Anda implementasikan nanti.
+
+  Selama pengembangan, Anda mungkin ingin membuat sketsa struktur program Anda sebelum mengimplementasikan detailnya. Pernyataan `pass` memungkinkan Anda melakukan ini tanpa kesalahan sintaks. Contoh:
+```
+age = 20
+
+if age < 18:
+  pass # TODO: Add underage logic later
+else:
+  print("Access granted")
+```
+  Komentar diabaikan oleh Python, tetapi *pass* adalah pernyataan sebenarnya yang dieksekusi (meskipun tidak melakukan apa pun). Anda membutuhkan *pass* di tempat Python mengharapkan pernyataan, bukan hanya komentar. Contoh:
+```
+score = 85
+
+if score > 90:
+  # This is excellent
+# This will raise an IndentationError
+```
+  Anda dapat menggunakan *pass* di cabang mana pun dari pernyataan *if-elif-else*. Contoh:
+```
+value = 50
+
+if value < 0:
+  print("Negative value")
+elif value == 0:
+  pass # Zero case - no action needed
+else:
+  print("Positive value")
+```
+  Meskipun di sini kita fokus pada penggunaan pernyataan if, *pass* juga umum digunakan dengan perulangan, fungsi, dan kelas. Contoh:
+```
+def calculate_discount(price):
+  pass # TODO: Implement discount logic
+
+# Function exists but doesn't do anything yet
+```
+
 8. Code Challenge
 
 ### Materi 2: Match
