@@ -1,4 +1,4 @@
-# Materi Python
+# MATERI PYTHON
 
 - Nama: Harsya Firmansyah
 - NIM: 1251170075
@@ -7,7 +7,7 @@
 ---
 ## Penjelasan Materi
 ### Materi 1: Python If...Else
-1. Python If
+**1. Python If**
   Python mendukung kondisi logika umum dari matematika:
 - Sama dengan: a == b
 - Tidak Sama Dengan: a != b
@@ -52,7 +52,7 @@ if is_logged_in:
 ```
   Python dapat mengevaluasi berbagai jenis nilai sebagai Benar atau Salah dalam pernyataan if. Nol ( 0 ), string kosong ( "" ), None , dan koleksi kosong diperlakukan sebagai False . Semua yang lain diperlakukan sebagai True. Ini termasuk angka positif ( 5 ), angka negatif ( -3 ), dan string apa pun yang tidak kosong (bahkan "False" diperlakukan sebagai True karena merupakan string yang tidak kosong).
   
-2. Python Elif
+**2. Python Elif**
   Kata kunci elif adalah cara Python untuk mengatakan "jika kondisi sebelumnya tidak benar, maka coba kondisi ini". Kata kunci elif memungkinkan Anda untuk memeriksa beberapa ekspresi untuk nilai True dan mengeksekusi blok kode segera setelah salah satu kondisi bernilai True, contoh:
 ```
 a = 33
@@ -110,7 +110,7 @@ elif day == 7:
   print("Sunday")
 ```
 
-3. Python Else
+**3. Python Else**
   Kata kunci *else* menangkap apa pun yang tidak tercakup oleh kondisi sebelumnya. Pernyataan *else* dieksekusi ketika kondisi *if* (dan kondisi *elif* lainnya ) bernilai False. Contoh:
 ```
 a = 200
@@ -165,7 +165,7 @@ else:
   print("Error: Username cannot be empty")
 ```
 
-4. Shorthand If
+**4. Shorthand If**
   Jika Anda hanya memiliki satu pernyataan untuk dieksekusi, Anda dapat meletakkannya pada baris yang sama dengan if pernyataan tersebut. Contoh:
 ```
 a = 5
@@ -206,7 +206,7 @@ print("Maximum value:", max_value)
 
   Sebagai catatan penting, meskipun pernyataan if yang disingkat dapat membuat kode lebih ringkas, hindari penggunaan berlebihan untuk kondisi yang kompleks. Untuk keterbacaan, gunakan pernyataan if-else biasa saat berurusan dengan banyak baris kode atau logika yang kompleks.
   
-5. Logical Operators
+**5. Logical Operators**
 Operator logika digunakan untuk menggabungkan pernyataan kondisional. Python memiliki tiga operator logika:
 - *and* Mengembalikan True jika kedua pernyataan tersebut benar
 - *or* Mengembalikan True jika salah satu pernyataan benar
@@ -244,6 +244,25 @@ has_discount_code = True
 if (age < 18 or age > 65) and not is_student or has_discount_code:
   print("Discount applies!")
 ```
+
+Memahami cara kerja operator logika dengan nilai yang berbeda:
+1. *and* Operator Truth Table
+
+| Kondisi 1 | Kondisi 2 | Hasil |
+| :--- | :---: | :---: |
+| True | True | **True** |
+| True | False | **False** |
+| False | True | **False** |
+| False | False | **False** |
+
+2. *or* Operator Truth Table
+| Kondisi 1 | Kondisi 2 | Hasil |
+| :--- | :---: | :---: |
+| True | True | **True** |
+| True | False | **True** |
+| False | True | **True** |
+| False | False | **False** |
+
   Saat menggabungkan beberapa operator logika, gunakan tanda kurung untuk memperjelas maksud Anda dan mengontrol urutan evaluasi. Contoh:
 ```
 temperature = 25
@@ -254,7 +273,7 @@ if (temperature > 20 and not is_raining) or is_weekend:
   print("Great day for outdoor activities!")
 ```
 
-6. Nested If
+**6. Nested If**
   Anda dapat memiliki ifpernyataan di dalam pernyataan *if*. Ini disebut pernyataan *bersarang if*. Contoh:
 ```
 x = 41
@@ -314,7 +333,7 @@ if temperature > 20 and is_sunny:
   print("Perfect beach weather!")
 ```
 
-7. Pass Statement
+**7. Pass Statement**
   Pernyataan *if* tidak boleh kosong, tetapi jika karena suatu alasan Anda memiliki pernyataan *if* tanpa isi, masukkan isi *pass* pernyataan tersebut untuk menghindari kesalahan. Contoh:
 ```
 a = 33
@@ -365,16 +384,168 @@ def calculate_discount(price):
 # Function exists but doesn't do anything yet
 ```
 
-8. Code Challenge
+**8. Code Challenge**
 
 ### Materi 2: Match
-1. Match
-2. Code Challenge
+**1. Match**
+  Pernyataan *match* digunakan untuk melakukan tindakan berbeda berdasarkan kondisi yang berbeda. Daripada menulis banyak if..else pernyataan, Anda bisa menggunakan pernyataan match. Pernyataan tersebut matchmemilih salah satu dari banyak blok kode yang akan dieksekusi.
+```
+match expression:
+  case x:
+    code block
+  case y:
+    code block
+  case z:
+    code block
+  ```
+  Beginilah cara kerjanya:
+- Ekspresi tersebut matchdievaluasi sekali.
+- Nilai ekspresi tersebut dibandingkan dengan nilai masing-masing case.
+- Jika ditemukan kecocokan, blok kode yang terkait akan dieksekusi.
+
+Contoh di bawah ini menggunakan nomor hari dalam seminggu untuk mencetak nama hari dalam seminggu:
+```
+day = 4
+match day:
+  case 1:
+    print("Monday")
+  case 2:
+    print("Tuesday")
+  case 3:
+    print("Wednesday")
+  case 4:
+    print("Thursday")
+  case 5:
+    print("Friday")
+  case 6:
+    print("Saturday")
+  case 7:
+    print("Sunday")
+```
+  Gunakan karakter garis bawah "_" sebagai nilai kasus terakhir jika Anda ingin blok kode dieksekusi ketika tidak ada kecocokan lain:
+```
+day = 4
+match day:
+  case 6:
+    print("Today is Saturday")
+  case 7:
+    print("Today is Sunday")
+  case _:
+    print("Looking forward to the Weekend")
+```
+  Nilai "_" akan selalu cocok, jadi penting untuk menempatkannya sebagai kasus terakhir agar berfungsi sebagai kasus default.
+
+  Gunakan karakter pipa | sebagai operator "atau" dalam evaluasi kasus untuk memeriksa kecocokan lebih dari satu nilai dalam satu kasus:
+```
+day = 4
+match day:
+  case 1 | 2 | 3 | 4 | 5:
+    print("Today is a weekday")
+  case 6 | 7:
+    print("I love weekends!")
+```
+  Anda dapat menambahkan if pernyataan dalam evaluasi kasus sebagai pengecekan kondisi tambahan:
+```
+month = 5
+day = 4
+match day:
+  case 1 | 2 | 3 | 4 | 5 if month == 4:
+    print("A weekday in April")
+  case 1 | 2 | 3 | 4 | 5 if month == 5:
+    print("A weekday in May")
+  case _:
+    print("No match")
+  ```
+
+**2. Code Challenge**
 
 ### Materi 3: While Loops
-1. While Loops
-2. Code Challenge
+**1. While Loops**
+Python memiliki dua perintah perulangan dasar:
+- <while> loops
+- <for> loops
+
+  Dengan while loops, kita dapat mengeksekusi serangkaian pernyataan selama suatu kondisi bernilai benar. Contoh:
+```
+i = 1
+while i < 6:
+  print(i)
+  i += 1
+```
+Catatan: ingat untuk menambah nilai i, jika tidak, perulangan akan terus berlanjut tanpa henti.
+  Perulangan while membutuhkan variabel-variabel yang relevan agar siap digunakan. Dalam contoh ini, kita perlu mendefinisikan variabel pengindeksan, i , yang kita tetapkan nilainya menjadi 1.
+
+  Dengan pernyataan break, kita dapat menghentikan perulangan meskipun kondisi while bernilai benar. Contoh:
+```
+i = 1
+while i < 6:
+  print(i)
+  if i == 3:
+    break
+  i += 1
+```
+  Dengan pernyataan continue, kita dapat menghentikan iterasi saat ini, dan melanjutkan ke iterasi berikutnya. Contoh:
+```
+i = 0
+while i < 6:
+  i += 1
+  if i == 3:
+    continue
+  print(i)
+```
+  Dengan pernyataan else, kita dapat menjalankan blok kode sekali saja ketika kondisi tersebut tidak lagi benar. Contoh:
+```
+i = 1
+while i < 6:
+  print(i)
+  i += 1
+else:
+  print("i is no longer less than 6")
+```
+  Catatan: Blok ini else TIDAK akan dieksekusi jika perulangan dihentikan oleh sebuah break pernyataan.
+  
+**2. Code Challenge**
 
 ### Materi 4: For Loops
-1. For Loops
-2. Code Challenge
+**1. For Loops**
+  <for> loop digunakan untuk mengulang suatu urutan (baik berupa daftar, tuple, kamus, himpunan, atau string). Ini kurang mirip dengan kata kunci `for` dalam bahasa pemrograman lain, dan lebih berfungsi seperti metode iterator seperti yang ditemukan dalam bahasa pemrograman berorientasi objek lainnya. Dengan for loop, kita dapat mengeksekusi serangkaian pernyataan, satu kali untuk setiap item dalam daftar, tuple, set, dan lain sebagainya. Contoh:
+```
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x)
+```
+for loop tidak memerlukan variabel pengindeksan yang ditetapkan sebelumnya.
+
+  Bahkan string pun merupakan objek yang dapat diiterasi, karena berisi urutan karakter. Contoh:
+```
+for x in "banana":
+  print(x)
+```
+  Dengan pernyataan `break` , kita dapat menghentikan perulangan sebelum selesai memproses semua item. Contoh:
+```
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x)
+  if x == "banana":
+    break
+```
+  Dengan pernyataan `continue` , kita dapat menghentikan iterasi loop saat ini dan melanjutkan ke iterasi berikutnya. Contoh:
+```
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  if x == "banana":
+    continue
+  print(x)
+```
+  Untuk menjalankan serangkaian kode dalam jumlah yang ditentukan, kita dapat menggunakan range () fungsi tersebut. Fungsi range () mengembalikan serangkaian angka, dimulai dari 0 secara default, dan bertambah 1 (secara default), dan berakhir pada angka yang ditentukan. Contoh:
+```
+for x in range(6):
+  print(x)
+```
+  Perhatikan bahwa range (6) ini bukan nilai 0 hingga 6, tetapi nilai 0 hingga 5. Fungsi ini range()secara default menggunakan nilai awal 0, namun dimungkinkan untuk menentukan nilai awal dengan menambahkan parameter: range(2, 6), yang berarti nilai dari 2 hingga 6 (tetapi tidak termasuk 6). Contoh:
+```
+for x in range(2, 6):
+  print(x)
+```
+
+**2. Code Challenge**
