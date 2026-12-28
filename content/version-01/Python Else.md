@@ -1,10 +1,10 @@
 ---
 date: 2026-12-26
-title: ""
+title: "Python Else Statement"
 group: ""
 sorts: 1
 terms: "programing"
-owner: your name
+owner: Harsya Firmansyah
 description: "content description"
 ---
 
