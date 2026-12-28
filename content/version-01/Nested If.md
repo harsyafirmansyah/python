@@ -1,21 +1,19 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "Pernyataan If Bersarang"
+date: 2026-12-26
+title: "Python Nested If"
 group: ""
-sorts: 1
+sorts: 70
 terms: "programing"
 owner: Harsya Firmansyah
-description: "content description"
+description: "Details on Python nested if statements"
 ---
 
 ## General
-Anda dapat memiliki if pernyataan di dalam if pernyataan. Ini disebut pernyataan bersarang if. Setiap tingkat penestingan menciptakan 
-tingkat pengambilan keputusan yang lebih dalam. Kode tersebut mengevaluasi kondisi dari yang terluar ke dalam. Anda dapat membuat 
-struktur bertingkat sedalam yang dibutuhkan, tetapi perlu diingat bahwa terlalu banyak tingkatan dapat membuat kode lebih sulit dibaca.
-Terkadang, pernyataan if bersarang dapat disederhanakan menggunakan operator logika seperti dan. Pilihannya tergantung pada logika Anda.
+Sebuah blok kode dapat memiliki pernyataan if di dalam pernyataan if. Ini disebut pernyataan if bersarang. Setiap tingkat penestingan menciptakan tingkat pengambilan keputusan yang lebih dalam. Kode tersebut mengevaluasi kondisi dari yang terluar ke dalam. Blok kode dapat dibuat dalam struktur bertingkat sedalam yang dibutuhkan, tetapi perlu diingat bahwa terlalu banyak tingkatan dapat membuat kode lebih sulit dibaca. Terkadang, pernyataan if bersarang dapat disederhanakan menggunakan operator logika seperti and. Pilihannya tergantung pada logika tertentu.
 
 ## Attribute
-Contain attribute of documentation
+-
+
 ## Example
 
 Conain of example of code
@@ -31,7 +29,9 @@ if x > 10:
   else:
     print("but not above 20.")
 ```
-###  code snipet 2
+Dalam contoh ini, pernyataan if bagian dalam hanya akan dijalankan jika kondisi luar ( x > 10 ) benar.
+
+###  code snipet 2 - Memeriksa beberapa kondisi dengan penestingan
 ```
 age = 25
 has_license = True
@@ -44,7 +44,9 @@ if age >= 18:
 else:
   print("You are too young to drive")
 ```
-###  code snipet 3
+Mengecek syarat mengemudi secara bertingkat—usia minimal 18 terlebih dahulu, baru kepemilikan SIM (has_license).
+
+###  code snipet 3 - Tiga tingkatan penestingan
 ```
 score = 85
 attendance = 90
@@ -61,6 +63,8 @@ if score >= 60:
 else:
   print("Fail")
 ```
+Menentukan status kelulusan berjenjang berdasarkan nilai, kehadiran, dan pengumpulan tugas secara berurutan.
+
 ###  code snipet 4
 ```
 temperature = 25
@@ -70,7 +74,9 @@ if temperature > 20:
   if is_sunny:
     print("Perfect beach weather!")
 ```
-###  code snipet 5
+Menampilkan pesan cuaca pantai hanya jika suhu di atas 20 dan kondisi sedang cerah (is_sunny).
+
+###  code snipet 5 - Validasi login dengan pemeriksaan bertingkat
 ```
 username = "Emil"
 password = "python123"
@@ -87,27 +93,24 @@ if username:
 else:
   print("Username required")
 ```
-## Security and Privacy
+Memvalidasi proses login secara bertahap dengan mengecek keterisian username, password, lalu status aktif akun (is_active).
 
-Contain of information about security and privacy
+## Security and Privacy
+Tidak ada dampak langsung
 
 ## Technical Summary
-Contain of information about tecnical things
-
+-
 
 ## Spesifications
-
-Contain of information about technology spesification
+Tidak ada spesifikasi khusus
 
 ## Compability
-
-Contain of compability of subject to another technology, using table for this kind of informtion.
+| Alat Bantu | Bisa menjalankan Python |
+|---|---|
+| VS Code | Ya |
+| PyCharm | Ya |
+| OpenAPI | Ya |
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1
-- ref 2
-
-
+- W3schools. (n.d.) [Python Nested If]. https://www.w3schools.com/python/python_if_nested_if.asp
 
