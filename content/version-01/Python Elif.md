@@ -2,10 +2,10 @@
 date: 2026-12-26
 title: "Python Elif Statement"
 group: ""
-sorts: 1
+sorts: 66
 terms: "programing"
 owner: Harsya Firmansyah
-description: "Rincian materi python elif"
+description: "Details on the Python “elif” Statement"
 ---
 
 ## General
@@ -13,8 +13,7 @@ description: "Rincian materi python elif"
 kondisi yang bernilai True lalu segera mengeksekusinya. Beberapa pernyataan elif dapat digunakan berapa kali pun sesuai kebutuhan.
 Python akan memeriksa setiap kondisi secara berurutan dan mengeksekusi kondisi pertama yang bernilai benar.
 
-Saat menggunakan Elif, Python mengevaluasi kondisi dari atas ke bawah. Begitu menemukan kondisi yang benar, blok tersebut 
-akan dieksekusi dan semua kondisi yang tersisa akan dilewati.
+Saat menggunakan Elif, Python mengevaluasi kondisi dari atas ke bawah. Begitu menemukan kondisi yang benar, blok tersebut akan dieksekusi dan semua kondisi yang tersisa akan dilewati.
 
 Elif digunakan ketika memiliki beberapa kondisi yang saling eksklusif untuk diperiksa. Hal ini jauh lebih efisien daripada menggunakan 
 beberapa pernyataan *if* terpisah karena Python berhenti memeriksa setelah menemukan kondisi yang benar.
@@ -106,17 +105,18 @@ Untuk hours = 5, kondisi <= 1 dan <= 3 bernilai False, lalu berhenti di elif hou
 Tidak ada dampak langsung
 
 ## Technical Summary
-Contain of information about tecnical things
-
-## Spesifications
 -
 
-## Compability
-Tidak ada spesifikasi khusus.
+## Spesifications
+Tidak ada spesifikasi khusus
 
+## Compability
+| Alat Bantu | Bisa menjalankan Python |
+|---|---|
+| VS Code | Ya |
+| Sphinx | Ya |
+| OpenAPI | Ya |
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
 - W3schools. (n.d.) [Python If Statement]. https://www.w3schools.com/python/python_conditions.asp
-
-
