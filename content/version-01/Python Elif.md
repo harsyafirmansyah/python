@@ -1,31 +1,33 @@
 ---
 date: 2026-12-26
-title: "Materi Python Elif"
+title: "Python Elif Statement"
 group: ""
 sorts: 1
 terms: "programing"
 owner: Harsya Firmansyah
-description: ""
+description: "Rincian materi python elif"
 ---
 
 ## General
 *Elif* adalah kata kunci pada python sebagai opsi kondisi lain jika kondisi sebelumnya salah. Elif memungkinkan untuk memeriksa 
 kondisi yang bernilai True lalu segera mengeksekusinya. Beberapa pernyataan elif dapat digunakan berapa kali pun sesuai kebutuhan.
-Python akan memeriksa setiap kondisi secara berurutan dan mengeksekusi kondisi pertama yang bernilai benar. 
+Python akan memeriksa setiap kondisi secara berurutan dan mengeksekusi kondisi pertama yang bernilai benar.
 
-Saat Anda menggunakan *elif*, Python mengevaluasi kondisi dari atas ke bawah. Begitu menemukan kondisi yang benar, blok tersebut 
+Saat menggunakan Elif, Python mengevaluasi kondisi dari atas ke bawah. Begitu menemukan kondisi yang benar, blok tersebut 
 akan dieksekusi dan semua kondisi yang tersisa akan dilewati.
 
-Elif digunakan ketika memiliki beberapa kondisi yang saling eksklusif untuk diperiksa. Ini lebih efisien daripada menggunakan 
+Elif digunakan ketika memiliki beberapa kondisi yang saling eksklusif untuk diperiksa. Hal ini jauh lebih efisien daripada menggunakan 
 beberapa pernyataan *if* terpisah karena Python berhenti memeriksa setelah menemukan kondisi yang benar.
+
 ## Attribute
 Penting: Hanya kondisi pertama yang benar yang akan dieksekusi. Bahkan jika beberapa kondisi benar, Python akan berhenti setelah 
 mengeksekusi blok yang cocok pertama.
+
 ## Example
 
 Conain of example of code
 
-###  code snipet 1
+###  code snipet 1 - Pernyataan elif
 ```
 a = 33
 b = 33
@@ -34,7 +36,9 @@ if b > a:
 elif a == b:
   print("a and b are equal")
 ```
-###  code snipet 2
+Dalam contoh ini, a sama dengan b , jadi kondisi pertama tidak benar, tetapi kondisi elif benar, sehingga kita mencetak ke layar bahwa "a dan b sama".
+
+###  code snipet 2 - Menguji beberapa kondisi
 ```
 score = 75
 
@@ -47,7 +51,9 @@ elif score >= 70:
 elif score >= 60:
   print("Grade: D")
 ```
-###  code snipet 3
+Dalam contoh ini, program memeriksa setiap kondisi secara berurutan. Karena skornya adalah 75, program akan mencetak "Nilai: C" (kondisi pertama yang bernilai benar).
+
+###  code snipet 3 - Mengkategorikan kelompok usia
 ```
 age = 25
 
@@ -60,7 +66,8 @@ elif age < 65:
 elif age >= 65:
   print("You are a senior")
 ```
-###  code snipet 4
+Python mengevaluasi kondisi dari atas ke bawah dan berhenti di cabang pertama yang bernilai True.
+###  code snipet 4 - Pencari hari dalam seminggu
 ```
 day = 3
 
@@ -79,29 +86,37 @@ elif day == 6:
 elif day == 7:
   print("Sunday")
 ```
+Setiap cabang memeriksa kecocokan persis dengan ==. Untuk day = 3, kondisi day == 3 terpenuhi dan mencetak Wednesday.
 ###  code snipet 5
+```
+hours = 5
+
+if hours <= 1:
+    print("Tarif: Rp5.000")
+elif hours <= 3:
+    print("Tarif: Rp10.000")
+elif hours <= 6:
+    print("Tarif: Rp15.000")
+else:
+    print("Tarif maksimal harian: Rp25.000")
+```
+Untuk hours = 5, kondisi <= 1 dan <= 3 bernilai False, lalu berhenti di elif hours <= 6: (True).
 
 ## Security and Privacy
-
-Contain of information about security and privacy
+Tidak ada dampak langsung
 
 ## Technical Summary
 Contain of information about tecnical things
 
-
 ## Spesifications
-
-Contain of information about technology spesification
+-
 
 ## Compability
-
-Contain of compability of subject to another technology, using table for this kind of informtion.
+Tidak ada spesifikasi khusus.
 
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
-- W3school. *[Pernyataan Elif Python]*. https://www.w3schools.com/python/python_if_elif.asp
-- ref 2
-
+- W3schools. (n.d.) [Python If Statement]. https://www.w3schools.com/python/python_conditions.asp
 
 
