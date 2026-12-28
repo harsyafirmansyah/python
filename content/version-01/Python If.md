@@ -2,10 +2,10 @@
 Date: 2026-12-26
 Title: "Python If Statement"
 Group: ""
-Sorts: 1
+Sorts: 65
 Terms: "programing"
 Owner: Harsya Firmansyah
-Description: "Rincian materi kondisi dan pernyataan If dalam Python"
+Description: "Details on conditional statements and “if” statements in Python"
 ---
 
 ## General
@@ -92,5 +92,3 @@ Tidak ada spesifikasi khusus
 
 list of reference for documentation compilation, Use APA Style of citation
 - W3schools. (n.d.) *[Python If Statement]*. https://www.w3schools.com/python/python_conditions.asp
-
-
