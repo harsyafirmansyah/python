@@ -1,11 +1,11 @@
 ---
 Date: 2026-12-26
-Title: "Materi Python Pernyataan “if”"
+Title: "Python If Statement"
 Group: ""
 Sorts: 1
 Terms: "programing"
 Owner: Harsya Firmansyah
-Description: "Rincian materi python tentang kondisi If"
+Description: "Rincian materi kondisi dan pernyataan If dalam Python"
 ---
 
 ## General
@@ -21,35 +21,38 @@ Kondisi-kondisi tersebut dapat digunakan dalam beberapa cara, seperti dalam pern
 Python mengandalkan indentasi (spasi di awal baris) untuk menentukan cakupan dalam kode. Bahasa pemrograman lain sering menggunakan kurung kurawal untuk tujuan ini. Pernyataan if tanpa indentasi akan menimbulkan kesalahan. Oleh karena itu, semua pernyataan harus diberi indentasi pada level yang sama.
 
 ## Attribute
-Catatan identasi: Anda dapat menggunakan spasi atau tab untuk indentasi, tetapi Anda harus menggunakan jumlah indentasi yang sama untuk semua pernyataan dalam blok kode yang sama.
+Catatan identasi: Dalam blok kode dapat menggunakan spasi atau tab untuk indentasi, tetapi harus menggunakan jumlah indentasi yang sama untuk semua pernyataan dalam blok kode yang sama.
 
-Python dapat mengevaluasi berbagai jenis nilai sebagai Benar atau Salah dalam pernyataan if. Nol ( 0 ), string kosong ( "" ), None, dan koleksi kosong diperlakukan sebagai False. Semua yang lain diperlakukan sebagai True. Ini termasuk angka positif ( 5 ), angka negatif ( -3 ), dan string apa pun yang tidak kosong (bahkan "False" diperlakukan sebagai True karena merupakan string yang tidak kosong).
+Python dapat mengevaluasi berbagai jenis nilai sebagai *True* atau *False* dalam pernyataan if. Nol ( 0 ), string kosong ( "" ), None, dan koleksi kosong diperlakukan sebagai False, selain itu diperlakukan sebagai True. Ini termasuk angka positif ( 5 ), angka negatif ( -3 ), dan string apa pun yang tidak kosong (bahkan "False" diperlakukan sebagai True karena merupakan string yang tidak kosong).
 
 ## Example
 
 Conain of example of code
 
-###  code snipet 1
+###  code snipet 1 - Pernyataan If
 ```
 A = 37
 B = 26
 if A > B:
   print("A is greater than B")
 ```
-###  code snipet 2
+Contoh tersebut menggunakan dua variabel (A dan B). Pernyataan if digunakan untuk menguji apakah A lebih besar dari B. Karena A adalah 37, dan B adalah 26, kita tahu bahwa 37 lebih besar dari 26, dan karenanya kita mencetak ke layar bahwa "A is greater than B" pada fungsi *print*.
+###  code snipet 2 - Memeriksa angka positif
 ```
 number = 15
 if number > 0:
   print("The number is positive")
 ```
-###  code snipet 3
+Memeriksa kesesuaian *number = 15* untuk mengetahui bahwa *number* lebih besar dari 0, lalu mencetak hasil yang bernilai positif.
+###  code snipet 3 - Pernyataan If tanpa identasi.
 ```
 a = 33
 b = 200
 if b > a:
 print("b is greater than a") # you will get an error
 ```
-###  code snipet 4
+Blok kode ini menjadi error karena tidak adanya identasi/spasi.
+###  code snipet 4 - Beberapa pernyataan dalam blok If
 ```
 age = 20
 if age >= 18:
@@ -57,33 +60,37 @@ if age >= 18:
   print("You can vote")
   print("You have full legal rights")
 ```
-###  code snipet 5
+Semua baris dengan tingkat indentasi yang sama di bawah if age >= 18 akan dieksekusi berurutan jika kondisinya True (20 >= 18). Jika kondisinya False, ketiga baris tersebut dilewati bersama-sama.
+###  code snipet 5 - Menggunakan variabel boolean
 ```
 is_logged_in = True
 if is_logged_in:
   print("Welcome back!")
 ```
+Variabel Boolean dapat digunakan langsung dalam pernyataan if tanpa operator perbandingan.
 ## Security and Privacy
 
-Contain of information about security and privacy
+Tidak ada dampak langsung.
 
 ## Technical Summary
-Contain of information about tecnical things
 
+-
 
 ## Spesifications
 
-Contain of information about technology spesification
+Tidak ada spesifikasi khusus
 
 ## Compability
 
-Contain of compability of subject to another technology, using table for this kind of informtion.
+| Sistem operasi | Bisa menjalankan Python |
+|---|---|
+| Windows | Ya |
+| macOS | Ya |
+| Linux | Ya |
 
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
-- W3schools. *[Pernyataan If]*. https://www.w3schools.com/python/python_conditions.asp
-- ref 2
-
+- W3schools. (n.d.) *[Python If Statement]*. https://www.w3schools.com/python/python_conditions.asp
 
 
