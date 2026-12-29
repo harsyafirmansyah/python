@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-26
+Date: 2026-12-27
 Title: "Python If Statement"
 Group: ""
 Sorts: 65
 Terms: "programing"
 Owner: Harsya Firmansyah
-Description: "Details on conditional statements and “if” statements in Python"
+Description: "Details on Python If Statements"
 ---
 
 ## General
@@ -82,11 +82,11 @@ Tidak ada spesifikasi khusus
 
 ## Compability
 
-| Sistem operasi | Bisa menjalankan Python |
+| Alat bantu | Bisa menjalankan Python |
 |---|---|
-| Windows | Ya |
-| macOS | Ya |
-| Linux | Ya |
+| VS Code | Ya |
+| PyCharm | Ya |
+| Sphinx | Ya |
 
 ## Reference
 
